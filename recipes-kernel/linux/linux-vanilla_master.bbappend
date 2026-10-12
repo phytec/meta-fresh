@@ -1,2 +1,2 @@
 # file autocreated by fresher
-SRCREV = "d6d3455d8751854e0d1820f14184682e23ac4475"
+SRCREV = "24a19b953e2a3d0ea5a8c4951a0ab8f32720c907"
